@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Import CSS</title>
+    <style>
+      .internal-css {
+        background: green;
+        color: white;
+      }
+    </style>
+
+    <link rel="stylesheet" href="./css/style-1.css">
+  </head>
+  <body>
+    <!-- Way 1: Inline CSS -->
+    <p style="background: red; color: white">
+      Hello CSS World</p>
+
+    <!-- Way 2: Internal CSS -->
+    <p class="internal-css">Hello CSS World</p>
+
+    <!-- Way 3: External CSS -->
+    <p class="external-css">Hello CSS World</p>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Classes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        #servicePackages {
+            background-color: lightgray;
+            list-style-type: none;
+            display: block;
+            padding: 10px;
+            text-align: center;
+            line-height: 40px;
+        }
+
+        .service-package {
+            display: inline-block;
+            border: 1px solid black;
+            background-color: white;
+            width: 220px;
+            height: 250px;
+            padding-top: 15px;
+        }
+
+        button {
+            padding: 5px;
+        }
+
+        button::after {
+            content: " >>";
+        }
+
+        li:nth-child(2) {
+            background-color: rgb(229 241 252);
+        }
+
+        li:nth-child(2) > h3 {
+            color: #1766bf;
+        }
+    </style>
+</head>
+<body>
+    <ul id="servicePackages">
+        <li class="service-package">
+            <h3>Gói Cơ Bản</h3>
+            <h2>199.000đ/tháng</h2>
+            <p>1 Tài khoản người dùng</p>
+            <p>Hỗ trợ qua thư điện tử</p>
+            <p>5GB Dung lượng lưu trữ</p>
+            <button>Chọn gói này</button>
+        </li>
+        <li class="service-package">
+            <h3>Gói Chuyên Nghiệp</h3>
+            <h2>499.000đ/tháng</h2>
+            <p>1 Tài khoản người dùng</p>
+            <p>Hỗ trợ qua thư điện tử</p>
+            <p>5GB Dung lượng lưu trữ</p>
+            <button>Chọn gói này</button>
+        </li>
+        <li class="service-package">
+            <h3>Gói Doanh Nghiệp</h3>
+            <h2>999.000đ/tháng</h2>
+            <p>1 Tài khoản người dùng</p>
+            <p>Hỗ trợ qua thư điện tử</p>
+            <p>5GB Dung lượng lưu trữ</p>
+            <button>Chọn gói này</button>
+        </li>
+    </ul>
+</body>
+</html>
